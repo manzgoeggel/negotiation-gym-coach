@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "negotiation-gym": {
+      "type": "http",
+      "url": "https://app.negotiationgym.ai/api/mcp"
+    }
+  }
+}

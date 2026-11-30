@@ -1,0 +1,24 @@
+{
+  "name": "negotiation-gym-coach",
+  "displayName": "Negotiation Gym Coach",
+  "version": "1.0.0",
+  "description": "Prepare, get through and learn from a real negotiation. Negotiation Gym builds a full preparation with you, analyses offers and messages from the other side against your plan, and reviews conversations that already happened.",
+  "author": {
+    "name": "Negotiation Gym",
+    "url": "https://negotiationgym.ai"
+  },
+  "homepage": "https://negotiationgym.ai",
+  "keywords": [
+    "negotiation",
+    "coaching",
+    "preparation",
+    "sales",
+    "salary",
+    "procurement"
+  ],
+  "icon": "./logo.png",
+  "privacyPolicyUrl": "https://app.negotiationgym.ai/privacy",
+  "termsOfServiceUrl": "https://app.negotiationgym.ai/terms",
+  "license": "MIT",
+  "repository": "https://github.com/manzgoeggel/negotiation-gym-coach"
+}
